@@ -57,7 +57,7 @@ frame -> MotionDetector (MOG2 + morphology + contours)
 
 Layout: `src/motiontrack/` (detector, tracker, speed, pipeline, cli, synthetic) and `tests/`.
 
-## Development
+## Development 
 
 ```bash
 pytest          # or: python -m unittest discover -s tests
